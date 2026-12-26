@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Kadane'n Alogrthium/Kadane'n Alogrthium.vcxproj" />
+</Solution>

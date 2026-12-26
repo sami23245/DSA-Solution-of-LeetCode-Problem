@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="136_Single Number(leetcode)/136_Single Number(leetcode).vcxproj" />
+</Solution>
