@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="11-Container With Most Water/11-Container With Most Water.vcxproj" Id="6817f78c-1e02-4722-8147-b1a0c4e61c45" />
+</Solution>

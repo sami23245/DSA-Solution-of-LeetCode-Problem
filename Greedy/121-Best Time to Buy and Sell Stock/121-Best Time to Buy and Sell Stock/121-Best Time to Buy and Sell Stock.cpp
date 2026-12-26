@@ -15,8 +15,6 @@ public:
             }
             BestBuy = min(BestBuy, prices[i]);
         }
-        cout << BestBuy << "\n";
-        cout << maxProfit;
         return BestBuy, maxProfit;
     }
 };
