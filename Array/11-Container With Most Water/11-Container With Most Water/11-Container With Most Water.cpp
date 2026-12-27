@@ -4,7 +4,7 @@ using namespace std;
 
 class Solution {
 public:
-    int maxArea(vector<int>& height) {
+    int maxArea_Bruteforce(vector<int>& height) { //Brute-force
         int maxWater = 0;
         int n = 0;
         n = height.size();
@@ -19,13 +19,38 @@ public:
         cout << maxWater;
         return maxWater;
     }
+
+    int maxArea_optimal(vector<int>& height) { //optimal
+        int maxWater = 0;
+        int n = 0;
+        n = height.size();
+        int wigth;
+        int ht, w1, w2, area;
+        w1 = 0;
+        w2 = n - 1;
+        for (int i = 0; i < n;i++) {
+            wigth = w2 - w1;
+            ht = min(height[w1], height[w2]);
+            area = wigth * ht;
+            maxWater = max(area, maxWater);
+
+            if (height[w1] < height[w2]) {
+                w1++;
+            }
+            else {
+                w2--;
+            }
+        }
+        cout << maxWater;
+        return maxWater;
+    }
 };
 
 
 int main()
 {
     vector<int> height;
-    int n = 7;
+    int n = 8;
     int data;
 
     for (int i = 0;i <= n;i++) {
@@ -35,7 +60,7 @@ int main()
     }
 
     Solution S;
-    S.maxArea(height);
+    S.maxArea_optimal(height);
 }
 
 
