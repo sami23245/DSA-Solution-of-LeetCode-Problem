@@ -6,29 +6,25 @@ class Solution {
 public:
     vector<int> productExceptSelf(vector<int>& nums) {
         int n = nums.size();
-
-        
         vector<int> ans(n, 1);
-        vector<int> prefix(n, 1);
-        vector<int> sufix(n, 1);
 
-        
+        // 1. Initialize sufix to 1
+        long long int sufix = 1;
+
+        // 2. Multiply by nums[i - 1] to exclude nums[i]
         for (int i = 1; i < n; i++) {
-            prefix[i] = prefix[i - 1] * nums[i - 1];
+            ans[i] = ans[i - 1] * nums[i - 1];
         }
 
         for (int i = n - 2; i >= 0; i--) {
-            sufix[i] = sufix[i + 1] * nums[i + 1];
-        }
-
-        
-        for (int i = 0; i < n; i++) {
-            ans[i] = prefix[i] * sufix[i];
+            sufix *= nums[i + 1];
+            ans[i] *= sufix;
         }
 
         return ans;
     }
 };
+
 
 
 
